@@ -3,13 +3,13 @@
     "name": "Bruce's Portfolio",
     "subtitle": "全局资产控制台",
     "currency": "USD",
-    "updatedAt": "2026-12-09T13:57:36+08:00"
+    "updatedAt": "2026-12-10T06:41:41+08:00"
   },
   "sentiment": {
     "usStocks": {
       "name": "美股",
       "source": "CNN Fear & Greed",
-      "score": 31,
+      "score": 29,
       "status": "恐惧",
       "history": [
         31,
@@ -40,8 +40,8 @@
         42,
         34,
         31,
-        31,
-        31
+        29,
+        29
       ],
       "historyDates": [
         "2026-10-29",
@@ -75,7 +75,7 @@
         "2026-12-08",
         "2026-12-09"
       ],
-      "observedAt": "2026-12-09T01:00:00+00:00"
+      "observedAt": "2026-12-09T22:21:51+00:00"
     },
     "crypto": {
       "name": "加密货币",
