@@ -3,7 +3,7 @@
     "name": "Bruce's Portfolio",
     "subtitle": "全局资产控制台",
     "currency": "USD",
-    "updatedAt": "2026-12-16T17:32:35+08:00"
+    "updatedAt": "2026-12-17T02:14:17+08:00"
   },
   "sentiment": {
     "usStocks": {
@@ -40,7 +40,7 @@
         24,
         28,
         26,
-        22,
+        24,
         22
       ],
       "historyDates": [
@@ -75,7 +75,7 @@
         "2026-12-15",
         "2026-12-16"
       ],
-      "observedAt": "2026-12-16T09:16:16+00:00"
+      "observedAt": "2026-12-16T18:11:37+00:00"
     },
     "crypto": {
       "name": "加密货币",
